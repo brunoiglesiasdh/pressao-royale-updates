@@ -1,8 +1,8 @@
 {
-  "versao": 11,
-  "nome": "1.10-teclado",
-  "pacote_url": "conteudo-v11.pck",
-  "sha256": "d1bf138182937fd94ff58af848cebc1b3d1315c9603a9745aa643f965f82348f",
-  "tamanho": 527388,
+  "versao": 12,
+  "nome": "1.11-painel-hud",
+  "pacote_url": "conteudo-v12.pck",
+  "sha256": "7c84eb4b270c6295511b1eee940ac9c1fa4509800e2f3b4acdddd7f04c1cd6f3",
+  "tamanho": 536732,
   "apk_minimo": 10
 }
