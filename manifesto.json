@@ -1,8 +1,8 @@
 {
-  "versao": 12,
-  "nome": "1.11-painel-hud",
-  "pacote_url": "conteudo-v12.pck",
-  "sha256": "7c84eb4b270c6295511b1eee940ac9c1fa4509800e2f3b4acdddd7f04c1cd6f3",
-  "tamanho": 536732,
+  "versao": 13,
+  "nome": "1.12-editor-pubg",
+  "pacote_url": "conteudo-v13.pck",
+  "sha256": "80f90a1f6c4f2c53630910be6e3249a3bd5e453008db3121fa6ec031c06b1caa",
+  "tamanho": 541644,
   "apk_minimo": 10
 }
