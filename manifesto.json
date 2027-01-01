@@ -1,8 +1,8 @@
 {
-  "versao": 9,
-  "nome": "1.8-ressalvas",
+  "versao": 10,
+  "nome": "1.9-toque-internet",
   "pacote_url": "conteudo.pck",
-  "sha256": "0725dd42dbd6bba15e1e091b87fc996b913360c1b1a3c639612af426decc651a",
-  "tamanho": 516248,
-  "apk_minimo": 7
+  "sha256": "e3b1adfcc223ea92de88b3ee88411df6f0f5e0d405b7be012bc2b6ffbc2a8d49",
+  "tamanho": 525624,
+  "apk_minimo": 10
 }
