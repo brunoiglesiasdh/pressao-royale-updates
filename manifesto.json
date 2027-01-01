@@ -1,8 +1,8 @@
 {
-  "versao": 14,
-  "nome": "1.13-botoes-redondos",
-  "pacote_url": "conteudo-v14.pck",
-  "sha256": "73cd9767df0f81c16e503168b7dab620509ae5c28d9221eda2a01dfc258d0577",
-  "tamanho": 543964,
+  "versao": 15,
+  "nome": "1.14-setas-editor",
+  "pacote_url": "conteudo-v15.pck",
+  "sha256": "8d92ebc7a6f21239f4b866d15af8a7d13715bc233f22889547959b71d2bd4dcb",
+  "tamanho": 546700,
   "apk_minimo": 10
 }
