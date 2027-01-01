@@ -1,8 +1,8 @@
 {
-  "versao": 13,
-  "nome": "1.12-editor-pubg",
-  "pacote_url": "conteudo-v13.pck",
-  "sha256": "80f90a1f6c4f2c53630910be6e3249a3bd5e453008db3121fa6ec031c06b1caa",
-  "tamanho": 541644,
+  "versao": 14,
+  "nome": "1.13-botoes-redondos",
+  "pacote_url": "conteudo-v14.pck",
+  "sha256": "73cd9767df0f81c16e503168b7dab620509ae5c28d9221eda2a01dfc258d0577",
+  "tamanho": 543964,
   "apk_minimo": 10
 }
