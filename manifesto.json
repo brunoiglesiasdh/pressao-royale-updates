@@ -1,8 +1,8 @@
 {
-  "versao": 8,
-  "nome": "1.7-dopamina",
+  "versao": 9,
+  "nome": "1.8-ressalvas",
   "pacote_url": "conteudo.pck",
-  "sha256": "bacc56c7f1d1fe71ddc8b5c1a54c0da04ce019da31b75e65429d1469a2ac74ab",
-  "tamanho": 513384,
+  "sha256": "0725dd42dbd6bba15e1e091b87fc996b913360c1b1a3c639612af426decc651a",
+  "tamanho": 516248,
   "apk_minimo": 7
 }
