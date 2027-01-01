@@ -1,8 +1,8 @@
 {
-  "versao": 15,
-  "nome": "1.14-setas-editor",
-  "pacote_url": "conteudo-v15.pck",
-  "sha256": "8d92ebc7a6f21239f4b866d15af8a7d13715bc233f22889547959b71d2bd4dcb",
-  "tamanho": 546700,
+  "versao": 16,
+  "nome": "1.15-hud-pubg",
+  "pacote_url": "conteudo-v16.pck",
+  "sha256": "cae5fbdc61489215df4db3e2cf80bb71086f3a5f33591d4cc86b929288770265",
+  "tamanho": 553244,
   "apk_minimo": 10
 }
