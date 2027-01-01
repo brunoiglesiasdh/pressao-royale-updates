@@ -1,8 +1,8 @@
 {
-  "versao": 7,
-  "nome": "1.5-atualizador",
+  "versao": 8,
+  "nome": "1.7-dopamina",
   "pacote_url": "conteudo.pck",
-  "sha256": "6d2faf9fa207b648851357e80740381cd25426e2d72b2194ea40e7f237949e1b",
-  "tamanho": 456892,
-  "apk_minimo": 6
+  "sha256": "bacc56c7f1d1fe71ddc8b5c1a54c0da04ce019da31b75e65429d1469a2ac74ab",
+  "tamanho": 513384,
+  "apk_minimo": 7
 }
