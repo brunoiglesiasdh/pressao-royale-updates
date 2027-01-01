@@ -1,8 +1,8 @@
 {
-  "versao": 10,
-  "nome": "1.9-toque-internet",
-  "pacote_url": "conteudo.pck",
-  "sha256": "e3b1adfcc223ea92de88b3ee88411df6f0f5e0d405b7be012bc2b6ffbc2a8d49",
-  "tamanho": 525624,
+  "versao": 11,
+  "nome": "1.10-teclado",
+  "pacote_url": "conteudo-v11.pck",
+  "sha256": "d1bf138182937fd94ff58af848cebc1b3d1315c9603a9745aa643f965f82348f",
+  "tamanho": 527388,
   "apk_minimo": 10
 }
