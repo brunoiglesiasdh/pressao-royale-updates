@@ -1,8 +1,8 @@
 {
-  "versao": 17,
-  "nome": "1.16-salto-visual",
-  "pacote_url": "conteudo-v17.pck",
-  "sha256": "f3f55530fe258a329c83aa3583354b337b07fa898490d5740515c0bb32d6024e",
-  "tamanho": 671092,
+  "versao": 18,
+  "nome": "1.17-arsenal",
+  "pacote_url": "conteudo-v18.pck",
+  "sha256": "dd06f0791495bad8cbac85865fdb26684a5703e776282fcc6aeef3d98fec7c89",
+  "tamanho": 5776152,
   "apk_minimo": 10
 }
