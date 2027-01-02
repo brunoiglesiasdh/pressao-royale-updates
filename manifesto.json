@@ -1,8 +1,8 @@
 {
-  "versao": 16,
-  "nome": "1.15-hud-pubg",
-  "pacote_url": "conteudo-v16.pck",
-  "sha256": "cae5fbdc61489215df4db3e2cf80bb71086f3a5f33591d4cc86b929288770265",
-  "tamanho": 553244,
+  "versao": 17,
+  "nome": "1.16-salto-visual",
+  "pacote_url": "conteudo-v17.pck",
+  "sha256": "f3f55530fe258a329c83aa3583354b337b07fa898490d5740515c0bb32d6024e",
+  "tamanho": 671092,
   "apk_minimo": 10
 }
